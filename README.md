@@ -1,4 +1,4 @@
-# 4-Dff
+# 4-Diff
 A 4 pod differential swerve drive base, because why not?
 
 ## The Plan
@@ -11,7 +11,7 @@ A 4 pod differential swerve drive base, because why not?
 * Probably should explain what a differential swerve (hence forth, referred to as a "diffy") is.  
 * Essentially there are 2 motors work together to drive one wheel.  
 * Run the two motors at the same speed, and you will go in a straight line (Hopefully forwards).  
-* Interesting stuff occurs when one motor is running at a different speed.  
+* Interesting stuff occurs when one motor is running at a different speed. The wheel is supposed to turn in a controlled and intentional manner. (See #4)  
 * In theory the wheel should be able to turn in both the axial and radial directions infinitely.  
 
 ### 3. Create a frame and strap 4 diffy pods and 8 cyclodial gearboxes with motors to it
